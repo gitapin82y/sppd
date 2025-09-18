@@ -1,0 +1,5 @@
+[28-Nov-2019 20:04:39 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be double, string given in /home/sapoycor/public_html/sppd/config/fungsi_rupiah.php on line 4
+[28-Nov-2019 20:04:39 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be double, string given in /home/sapoycor/public_html/sppd/config/fungsi_rupiah.php on line 4
+[28-Nov-2019 20:04:48 Asia/Jakarta] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/sapoycor/public_html/sppd/laporan/spp/spp.php on line 169
+[29-Nov-2019 04:47:27 Asia/Jakarta] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/sapoycor/public_html/sppd/laporan/spp/spp.php on line 169
+[29-Nov-2019 04:53:57 Asia/Jakarta] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/sapoycor/public_html/sppd/laporan/spp/spp.php on line 169
