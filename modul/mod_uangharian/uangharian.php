@@ -7,6 +7,14 @@
 		});
 	});
 </script>
+<?php
+	$idLog=$_SESSION['idLog'];
+	$idLevel=$_SESSION['idLevel'];
+	include("config/koneksi.php");
+	include("config/pagging.php");
+	include("config/fungsi_indotgl.php");
+include("config/fungsi_rupiah.php");
+	?>
 <script type="text/javascript">
 		 $(document).ready(function() {
 		  $("#txtcari").keyup(function() {

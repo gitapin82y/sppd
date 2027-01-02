@@ -160,7 +160,7 @@ switch(isset($_GET['act'])){
                                         </thead>
                                         <tbody>
 										<?php
-											$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_peg=tbl_pegawai.id_pegawai ORDER BY tbl_admin.id_admin ASC LIMIT $posisi,$batas");
+											$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_pegawai.id_peg=tbl_pegawai.id_pegawai ORDER BY tbl_admin.id_admin ASC LIMIT $posisi,$batas");
 											$num=mysql_num_rows($query);
 											$no=1;
 											while($r=mysql_fetch_array($query)){
@@ -199,7 +199,7 @@ switch(isset($_GET['act'])){
                                         </thead>
                                         <tbody>
 										<?php
-											$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_peg=tbl_pegawai.id_pegawai AND tbl_admin.id_peg='$idLog' ORDER BY tbl_admin.id_admin ASC LIMIT $posisi,$batas");
+											$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_pegawai.id_peg=tbl_pegawai.id_pegawai AND tbl_pegawai.id_peg='$idLog' ORDER BY tbl_admin.id_admin ASC LIMIT $posisi,$batas");
 											$num=mysql_num_rows($query);
 											$no=1;
 											while($r=mysql_fetch_array($query)){
@@ -243,7 +243,7 @@ break;
 
 case "update":
 $id_admin=$_GET['id_admin'];
-$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_admin='$id_admin' AND tbl_admin.id_peg=tbl_pegawai.id_pegawai");
+$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_admin='$id_admin' AND tbl_pegawai.id_peg=tbl_pegawai.id_pegawai");
 $r=mysql_fetch_array($query);
 ?>
 <div class="right_col" role="main">

@@ -198,7 +198,7 @@ break;
 
 case "update":
 $id_admin=$_GET['id_admin'];
-$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_admin='$id_admin' AND tbl_admin.id_peg=tbl_pegawai.id_pegawai");
+$query=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_admin='$id_admin' AND tbl_pegawai.id_peg=tbl_pegawai.id_pegawai");
 $r=mysql_fetch_array($query);
 ?>
 <div class="right_col" role="main">

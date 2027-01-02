@@ -158,7 +158,7 @@ switch(isset($_GET['act'])){
 										
 										<form method="post" action="laporan/spt/f_spt.php?id_kegiatan=<?php echo $r['id_kegiatan']; ?>">
                                             <div class="modal-header">
-                                                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">×</span>
+                                                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">ï¿½</span>
                                                 </button>
                                                 <h4 class="modal-title" id="myModalLabel">Setting Tanggal </h4>
                                             </div>
@@ -275,7 +275,7 @@ switch(isset($_GET['act'])){
                                         <div class="modal-content">
 
                                             <div class="modal-header">
-                                                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span>
+                                                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">ï¿½</span>
                                                 </button>
                                                 <h4 class="modal-title" id="myModalLabel2">Yang Menandatangani</h4>
                                             </div>

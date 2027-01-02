@@ -66,10 +66,17 @@ include("config/fungsi_rupiah.php");
 
 
 <body class="nav-md">
+
 <?php
-	$queryOn=mysql_query("SELECT * FROM tbl_admin, tbl_pegawai WHERE tbl_admin.id_peg=tbl_pegawai.id_pegawai AND tbl_admin.id_peg='$idLog'");
-	$rOn=mysql_fetch_array($queryOn);
+$queryOn = mysqli_query($koneksi, 
+    "SELECT * FROM tbl_admin 
+     JOIN tbl_pegawai ON tbl_admin.id_peg = tbl_pegawai.id_pegawai 
+     WHERE tbl_admin.id_peg='$idLog'"
+);
+
+$rOn = mysqli_fetch_array($queryOn);
 ?>
+
     <div class="container body">
         <div class="main_container">
             <div class="col-md-3 left_col">
